@@ -1,0 +1,24 @@
+{
+  "avd": "Pixel_Tablet",
+  "api": "36",
+  "perfil": "tablet",
+  "fuentes_sha256": "08a3a3b262f1265104b550711ae15a5a5c0dcc8cfb280200a969eb503c6d236c",
+  "apk_sha256": "2534d03d2db07f205d1abc468618c6069eb5737bebdea7d681e29c117e7e98cb",
+  "test_apk_sha256": "ee8e774f2ccf068ab76bc82bc27f7643f42b29f5b1e150eece98878b07d65dce",
+  "unitarias": {
+    "datos": 6,
+    "utilidades": 12,
+    "ui": 17
+  },
+  "lint": {
+    "app": 7,
+    "datos": 0,
+    "utilidades": 0,
+    "ui": 0
+  },
+  "instrumentadas": {
+    "claro": 2,
+    "oscuro": 2
+  },
+  "tema_restaurado": "no"
+}

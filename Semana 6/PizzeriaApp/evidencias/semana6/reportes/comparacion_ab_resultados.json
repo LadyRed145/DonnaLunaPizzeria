@@ -1,0 +1,146 @@
+{
+  "antes_claro": {
+    "startup": 1250,
+    "startup_samples": [
+      1250,
+      1231,
+      1252
+    ],
+    "idle": {
+      "frames": 369,
+      "jank": 15,
+      "jank_pct": 4.07,
+      "p50": 24,
+      "p90": 28,
+      "p95": 32,
+      "p99": 46
+    },
+    "idle_mem": {
+      "pss": 75592,
+      "rss": 204480,
+      "swap": 0
+    },
+    "active": {
+      "frames": 1015,
+      "jank": 96,
+      "jank_pct": 9.46,
+      "p50": 24,
+      "p90": 32,
+      "p95": 57,
+      "p99": 150
+    },
+    "active_mem": {
+      "pss": 82291,
+      "rss": 214136,
+      "swap": 0
+    }
+  },
+  "despues_claro": {
+    "startup": 1220,
+    "startup_samples": [
+      1232,
+      1132,
+      1220
+    ],
+    "idle": {
+      "frames": 372,
+      "jank": 10,
+      "jank_pct": 2.69,
+      "p50": 17,
+      "p90": 26,
+      "p95": 27,
+      "p99": 32
+    },
+    "idle_mem": {
+      "pss": 75415,
+      "rss": 204260,
+      "swap": 0
+    },
+    "active": {
+      "frames": 1111,
+      "jank": 90,
+      "jank_pct": 8.1,
+      "p50": 21,
+      "p90": 32,
+      "p95": 48,
+      "p99": 150
+    },
+    "active_mem": {
+      "pss": 86968,
+      "rss": 218808,
+      "swap": 0
+    }
+  },
+  "despues_oscuro": {
+    "startup": 1224,
+    "startup_samples": [
+      1322,
+      1224,
+      1199
+    ],
+    "idle": {
+      "frames": 370,
+      "jank": 10,
+      "jank_pct": 2.7,
+      "p50": 24,
+      "p90": 27,
+      "p95": 29,
+      "p99": 32
+    },
+    "idle_mem": {
+      "pss": 75640,
+      "rss": 204600,
+      "swap": 0
+    },
+    "active": {
+      "frames": 1096,
+      "jank": 97,
+      "jank_pct": 8.85,
+      "p50": 24,
+      "p90": 32,
+      "p95": 65,
+      "p99": 150
+    },
+    "active_mem": {
+      "pss": 87127,
+      "rss": 218972,
+      "swap": 0
+    }
+  },
+  "antes_oscuro": {
+    "startup": 1394,
+    "startup_samples": [
+      1802,
+      1394,
+      1309
+    ],
+    "idle": {
+      "frames": 369,
+      "jank": 10,
+      "jank_pct": 2.71,
+      "p50": 23,
+      "p90": 26,
+      "p95": 28,
+      "p99": 32
+    },
+    "idle_mem": {
+      "pss": 75418,
+      "rss": 204288,
+      "swap": 0
+    },
+    "active": {
+      "frames": 1011,
+      "jank": 88,
+      "jank_pct": 8.7,
+      "p50": 23,
+      "p90": 32,
+      "p95": 61,
+      "p99": 150
+    },
+    "active_mem": {
+      "pss": 82206,
+      "rss": 214028,
+      "swap": 0
+    }
+  }
+}
