@@ -31,8 +31,7 @@ PizzeriaApp/
 │   └── viewmodel/  → Main, Registro, Consulta y fábrica
 ├── scripts/         → validar_semana7.py
 ├── evidencias/      → evidencias y reportes finales de Semana 7
-├── gradle/          → wrapper y catálogo de versiones
-└── README.md
+└── gradle/          → wrapper y catálogo de versiones
 ```
 
 **Dependencias:** `app → ui → datos → utilidades`, además de `ui → utilidades`. Los paquetes de UI se encuentran bajo `ui/src/main/java/com/donnaluna/pizzeriaapp/ui/`.
@@ -60,7 +59,7 @@ Flujo: **View → evento → ViewModel → Model/repositorio → estado observab
 | DIP | Inyección de contratos y operaciones del modelo mediante la fábrica; la UI no instancia repositorios concretos. |
 | KISS | Validaciones y cálculos comunes centralizados, coordinación explícita y componentes reutilizables; sin nuevos frameworks innecesarios. |
 
-Stack: Gradle 9.9.0, AGP 9.5.3, plugin Kotlin Compose 2.2.10, Compose BOM 2026.02.01, Lifecycle 2.11.1, coroutines 1.10.2. `minSdk = 24`, `compileSdk = 37`, `targetSdk = 37`; desugaring 2.1.5. La configuración del daemon solicita JDK 25. La validación final registrada se realizó en Pixel Tablet API 36; API 24 y celular no se certifican para esta versión.
+Stack: Gradle 9.9.0, AGP 9.5.3, plugin Kotlin Compose 2.2.10, Compose BOM 2026.02.01, Lifecycle 2.11.1, coroutines 1.10.2. `minSdk = 24`, `compileSdk = 37`, `targetSdk = 37`; desugaring 2.1.5. La configuración del daemon solicita JDK 25. La validación final registrada se realizó en Pixel Tablet API 36; El funcionamiento en celular API 37 fue comprobado manualmente; API 24 no fue validada.
 
 ## 🍕 Comportamiento de negocio
 
@@ -74,7 +73,7 @@ Stack: Gradle 9.9.0, AGP 9.5.3, plugin Kotlin Compose 2.2.10, Compose BOM 2026.0
 
 ## ▶️ Ejecutar y verificar
 
-1. Abre en Android Studio la carpeta `PizzeriaApp/` que contiene `settings.gradle.kts`.
+1. Abre en Android Studio la carpeta `Semana 7/PizzeriaApp/` que contiene `settings.gradle.kts`.
 2. Sincroniza Gradle con el JDK y SDK configurados (SDK API 37 y dependencias disponibles). `local.properties` se genera localmente; no se distribuye.
 3. Inicia un AVD o dispositivo compatible y ejecuta la configuración `app`.
 4. Registra un cliente, selecciona al menos una pizza, visita Entrega y confirma el pedido.
@@ -95,7 +94,7 @@ Stack: Gradle 9.9.0, AGP 9.5.3, plugin Kotlin Compose 2.2.10, Compose BOM 2026.0
 
 Validación completa registrada: 218 tareas Gradle, 47,425 s; suma de tiempos reportados por las suites unitarias: 1,120 s. Lint: **0 errores y 7 advertencias**, todas relativas a versiones disponibles de dependencias o Gradle; no se actualizaron durante el cierre para conservar el entorno validado.
 
-Desde la raíz del proyecto (terminal Fish):
+Desde `Semana 7/PizzeriaApp/` (terminal Fish):
 
 ```fish
 bash ./gradlew :datos:testDebugUnitTest :utilidades:testDebugUnitTest :ui:testDebugUnitTest :app:assembleDebug lintDebug --console=plain
@@ -111,17 +110,17 @@ El modo `--rapido` ejecuta las unitarias de forma incremental. El modo `--reanud
 
 ## 📸 Evidencias — Semana 7
 
-[**Abrir índice de evidencias**](evidencias/semana7/00_Indice.html). Las 18 capturas de funcionamiento (9 por tema) fueron generadas automáticamente sobre la Activity real mediante Compose Test y Android UiAutomation. Se presentan en orden del flujo. No se incluyen evidencias de Semana 6.
+[**Abrir índice de evidencias**](Semana%207/PizzeriaApp/evidencias/semana7/00_Indice.html). Las 18 capturas de funcionamiento (9 por tema) fueron generadas automáticamente sobre la Activity real mediante Compose Test y Android UiAutomation. Se presentan en orden del flujo. No se incluyen evidencias de Semana 6.
 
 | Orden | Evidencia | Descripción |
 |---|---|---|
-| 01 | [Arquitectura MVVM (HTML)](evidencias/semana7/01_Arquitectura/01_Estructura_MVVM.html) · [Árbol MVVM (PNG)](evidencias/semana7/01_Arquitectura/02_Arbol_MVVM.png) | Estructura obtenida del código real; el PNG es una representación generada, no una captura de Android Studio. |
-| 02 | [Flujo claro](evidencias/semana7/02_Flujo_Claro/) | Cliente, catálogo, promociones, pedido, total, estado, jornada e inventario. |
-| 03 | [Flujo oscuro](evidencias/semana7/03_Flujo_Oscuro/) | El mismo recorrido en modo oscuro. |
-| 04 | [Pruebas y Lint](evidencias/semana7/04_Pruebas/01_Pruebas_y_Lint.html) | Resultados unitarios e instrumentados, registros y advertencias. |
-| 05 | [Comparación A/B](evidencias/semana7/05_Rendimiento/01_Comparacion_AB.html) | Métricas originales de rendimiento, mejoras y limitaciones. |
+| 01 | [Arquitectura MVVM (HTML)](Semana%207/PizzeriaApp/evidencias/semana7/01_Arquitectura/01_Estructura_MVVM.html) · [Árbol MVVM (PNG)](Semana%207/PizzeriaApp/evidencias/semana7/01_Arquitectura/02_Arbol_MVVM.png) | Estructura obtenida del código real; el PNG es una representación generada, no una captura de Android Studio. |
+| 02 | [Flujo claro](Semana%207/PizzeriaApp/evidencias/semana7/02_Flujo_Claro/) | Cliente, catálogo, promociones, pedido, total, estado, jornada e inventario. |
+| 03 | [Flujo oscuro](Semana%207/PizzeriaApp/evidencias/semana7/03_Flujo_Oscuro/) | El mismo recorrido en modo oscuro. |
+| 04 | [Pruebas y Lint](Semana%207/PizzeriaApp/evidencias/semana7/04_Pruebas/01_Pruebas_y_Lint.html) | Resultados unitarios e instrumentados, registros y advertencias. |
+| 05 | [Comparación A/B](Semana%207/PizzeriaApp/evidencias/semana7/05_Rendimiento/01_Comparacion_AB.html) | Métricas originales de rendimiento, mejoras y limitaciones. |
 
-[Resultados originales de validación](evidencias/semana7/reportes/20261207-220827-291210/resultado.json) · [Medición A/B original](evidencias/semana7/reportes/ab-auto-20261207-224452-757827/resultado.json).
+[Resultados originales de validación](Semana%207/PizzeriaApp/evidencias/semana7/reportes/20261207-220827-291210/resultado.json) · [Medición A/B original](Semana%207/PizzeriaApp/evidencias/semana7/reportes/ab-auto-20261207-224452-757827/resultado.json).
 
 ## ⚡ Rendimiento y optimizaciones
 
