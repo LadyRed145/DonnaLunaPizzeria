@@ -1,0 +1,82 @@
+{
+  "fecha": "20261207-220827-291210",
+  "modo": "completo",
+  "gradle_segundos": 47.425,
+  "unitarias": {
+    "datos": {
+      "tests": 26,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.356
+    },
+    "utilidades": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.169
+    },
+    "ui": {
+      "tests": 27,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.595
+    }
+  },
+  "total": {
+    "tests": 65,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "app": {
+      "errors": 0,
+      "warnings": 7
+    },
+    "datos": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "utilidades": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "ui": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "instrumentadas": [
+    {
+      "modelo": "Pixel Tablet",
+      "serial": "emulator-5554",
+      "api": "36",
+      "tema": "claro",
+      "exitosas": 6,
+      "por_clase": {
+        "com.donnaluna.pizzeriaapp.RegresionTemasTest": 3,
+        "com.donnaluna.pizzeriaapp.TransicionesDonnaTest": 3
+      },
+      "segundos": 36.461,
+      "registro": "instrumentadas-Pixel_Tablet_emulator-5554-claro.txt"
+    },
+    {
+      "modelo": "Pixel Tablet",
+      "serial": "emulator-5554",
+      "api": "36",
+      "tema": "oscuro",
+      "exitosas": 6,
+      "por_clase": {
+        "com.donnaluna.pizzeriaapp.RegresionTemasTest": 3,
+        "com.donnaluna.pizzeriaapp.TransicionesDonnaTest": 3
+      },
+      "segundos": 35.4,
+      "registro": "instrumentadas-Pixel_Tablet_emulator-5554-oscuro.txt"
+    }
+  ],
+  "ejecuciones_instrumentadas_exitosas": 12,
+  "estado": "OK"
+}

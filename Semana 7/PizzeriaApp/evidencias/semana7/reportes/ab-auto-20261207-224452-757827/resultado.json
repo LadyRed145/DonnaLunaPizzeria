@@ -1,0 +1,172 @@
+{
+  "estado": "OK",
+  "dispositivo": "emulator-5554",
+  "modelo": "Pixel Tablet",
+  "tema": "claro",
+  "repeticiones": 1,
+  "base": "/home/natalia/Archivos/Desarrollo App Móviles I/Semana 7/.respaldo-bloque6.eMwbXi/PizzeriaApp/app/build/outputs/apk/debug/app-debug.apk",
+  "actual": "/home/natalia/Archivos/Desarrollo App Móviles I/Semana 7/PizzeriaApp/app/build/outputs/apk/debug/app-debug.apk",
+  "muestras": {
+    "antes": [
+      {
+        "frames": 4434,
+        "janky_frames": 332,
+        "p50_ms": 24.0,
+        "p90_ms": 32.0,
+        "p95_ms": 40.0,
+        "p99_ms": 81.0,
+        "janky_pct": 7.488,
+        "arranque_ms": 1583,
+        "recorrido_s": 159.842,
+        "pasos": [
+          {
+            "paso": "Cliente: nombre, dirección, teléfono y correo",
+            "segundos": 61.117
+          },
+          {
+            "paso": "Abrir catálogo",
+            "segundos": 7.752
+          },
+          {
+            "paso": "Añadir una Italiana",
+            "segundos": 2.432
+          },
+          {
+            "paso": "Abrir Entrega",
+            "segundos": 7.638
+          },
+          {
+            "paso": "Confirmar pedido y verificar Panel",
+            "segundos": 22.793
+          },
+          {
+            "paso": "Pedido: Listo",
+            "segundos": 4.609
+          },
+          {
+            "paso": "Pedido: En camino",
+            "segundos": 4.612
+          },
+          {
+            "paso": "Pedido: Entregado",
+            "segundos": 4.65
+          },
+          {
+            "paso": "Verificar Jornada",
+            "segundos": 32.275
+          },
+          {
+            "paso": "Visitar Stock",
+            "segundos": 4.643
+          },
+          {
+            "paso": "Regresar a Cliente",
+            "segundos": 7.321
+          }
+        ]
+      }
+    ],
+    "despues": [
+      {
+        "frames": 1464,
+        "janky_frames": 252,
+        "p50_ms": 18.0,
+        "p90_ms": 48.0,
+        "p95_ms": 65.0,
+        "p99_ms": 150.0,
+        "janky_pct": 17.213,
+        "arranque_ms": 1488,
+        "recorrido_s": 153.773,
+        "pasos": [
+          {
+            "paso": "Cliente: nombre, dirección, teléfono y correo",
+            "segundos": 67.159
+          },
+          {
+            "paso": "Abrir catálogo",
+            "segundos": 7.492
+          },
+          {
+            "paso": "Añadir una Italiana",
+            "segundos": 2.349
+          },
+          {
+            "paso": "Abrir Entrega",
+            "segundos": 7.482
+          },
+          {
+            "paso": "Confirmar pedido y verificar Panel",
+            "segundos": 22.619
+          },
+          {
+            "paso": "Pedido: Listo",
+            "segundos": 4.704
+          },
+          {
+            "paso": "Pedido: En camino",
+            "segundos": 4.667
+          },
+          {
+            "paso": "Pedido: Entregado",
+            "segundos": 4.554
+          },
+          {
+            "paso": "Verificar Jornada",
+            "segundos": 20.477
+          },
+          {
+            "paso": "Visitar Stock",
+            "segundos": 4.67
+          },
+          {
+            "paso": "Regresar a Cliente",
+            "segundos": 7.599
+          }
+        ]
+      }
+    ]
+  },
+  "metodo": "ADB accesibilidad y gfxinfo; reloj real; arranque de proceso; tiempo del recorrido incluye automatización",
+  "metodo_id": "ab-foco-v3",
+  "sha256_antes": "60e52697b02d27a453453ddef6cc60cbf0d6d2de2c7ff53e4543bd767c3af02d",
+  "sha256_despues": "2e073a0c80d1c055e7f345ed38a74913d4a900a84be9d3533a48c7c5dcf536ff",
+  "limitacion": "Comparación exploratoria en AVD debug; incluye automatización ADB, no aísla cada cambio ni representa un dispositivo físico. Una repetición no demuestra una mejora estadística.",
+  "resumen": {
+    "antes": {
+      "arranque_ms": 1583,
+      "frames": 4434,
+      "janky_frames": 332,
+      "janky_pct": 7.488,
+      "p50_ms": 24.0,
+      "p90_ms": 32.0,
+      "p95_ms": 40.0,
+      "p99_ms": 81.0,
+      "recorrido_s": 159.842
+    },
+    "despues": {
+      "arranque_ms": 1488,
+      "frames": 1464,
+      "janky_frames": 252,
+      "janky_pct": 17.213,
+      "p50_ms": 18.0,
+      "p90_ms": 48.0,
+      "p95_ms": 65.0,
+      "p99_ms": 150.0,
+      "recorrido_s": 153.773
+    }
+  },
+  "variacion_pct": {
+    "janky_pct": 129.874,
+    "p50_ms": -25.0,
+    "janky_frames": -24.096,
+    "arranque_ms": -6.001,
+    "frames": -66.982,
+    "recorrido_s": -3.797,
+    "p90_ms": 50.0,
+    "p99_ms": 85.185,
+    "p95_ms": 62.5
+  },
+  "variacion_jank_pp": 9.725,
+  "apk_restaurado": true,
+  "tema_restaurado": true
+}

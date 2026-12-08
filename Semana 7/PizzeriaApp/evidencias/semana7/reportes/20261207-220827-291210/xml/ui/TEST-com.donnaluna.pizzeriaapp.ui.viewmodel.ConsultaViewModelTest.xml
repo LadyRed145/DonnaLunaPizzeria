@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-08T01:08:55.006Z" hostname="cachyos-x8664" time="0.203">
+  <properties/>
+  <testcase name="limiteGlobalSeRespetaEntreDistintosProductos" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.196"/>
+  <testcase name="catalogoSeObtieneDelContratoSinModificarInventario" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <testcase name="seleccionExponeCopiaYErrorSeActualizaAlEditar" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <testcase name="descuentoSigueElUmbralAlAgregarYQuitar" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

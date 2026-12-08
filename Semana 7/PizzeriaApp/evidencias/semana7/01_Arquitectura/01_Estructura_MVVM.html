@@ -1,0 +1,25 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>01 · Estructura modular MVVM</title><style>*{box-sizing:border-box}body{font:16px system-ui,sans-serif;background:#f5f3f8;color:#292239;margin:0;padding:32px}main{max-width:1450px;margin:auto}h1{color:#58347e;font-size:30px;margin:0 0 10px}h2{font-size:21px;color:#58347e}p{line-height:1.5}section,article{background:white;border:1px solid #ded5e8;border-radius:12px;padding:20px;margin:16px 0}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px;border-bottom:1px solid #e6e0ed}th{background:#eee7f5}a{color:#63369b}code,pre{font:14px monospace;white-space:pre-wrap;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid article{margin:0;padding:14px}.muted{color:#675d75;font-size:14px}img{max-width:100%}li{margin:7px 0}</style><main><h1>01 · Estructura modular MVVM</h1><p class="muted">Donna Luna Pizzería · PMY2201 · Semana 7</p><section><b>Módulos Gradle reales</b><pre>include(&quot;:app&quot;, &quot;:datos&quot;, &quot;:utilidades&quot;, &quot;:ui&quot;)</pre><p>app → ui → datos / utilidades. La fábrica y el coordinador conectan las vistas con los ViewModels.</p></section><div class="grid"><article><h2>Model · entidades</h2><p class="muted">datos/…/modelo</p><pre>CategoriaProducto.kt
+Cliente.kt
+EstadoPedido.kt
+Pedido.kt
+Producto.kt
+PromocionPedido.kt
+Repartidor.kt
+Usuario.kt</pre></article><article><h2>Model · repositorios</h2><p class="muted">datos/…/repositorios</p><pre>ClienteRepository.kt
+PedidoRepository.kt
+ProductoRepository.kt
+ResultadoInventario.kt</pre></article><article><h2>Model · servicios</h2><p class="muted">datos/…/servicios</p><pre>CatalogoPizzas.kt
+InventarioService.kt
+JornadaService.kt
+PromocionesService.kt
+RegistroClientesService.kt
+RepartidorService.kt
+SesionPizzeria.kt</pre></article><article><h2>ViewModel · presentación</h2><p class="muted">ui/…/viewmodel</p><pre>ConsultaViewModel.kt
+MainViewModel.kt
+PizzeriaViewModelFactory.kt
+RegistroViewModel.kt</pre></article><article><h2>View · pantallas</h2><p class="muted">ui/…/pantallas</p><pre>PantallaCliente.kt
+PantallaEntrega.kt
+PantallaPanel.kt
+PantallaPizzas.kt</pre></article><article><h2>View · soporte</h2><p class="muted">ui/…/navegacion</p><pre>FlujoPizzeria.kt
+MenuNavegacionDonna.kt
+PantallaPrincipal.kt</pre></article></div><p class="muted">Árbol generado automáticamente desde los archivos Kotlin presentes en el proyecto. No es una captura de Android Studio. Los componentes, estados y animaciones adicionales se conservan en ui.</p></main></html>

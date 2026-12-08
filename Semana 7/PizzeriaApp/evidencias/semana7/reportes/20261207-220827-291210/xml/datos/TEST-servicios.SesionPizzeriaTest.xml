@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="servicios.SesionPizzeriaTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-08T01:08:43.412Z" hostname="cachyos-x8664" time="0.02">
+  <properties/>
+  <testcase name="entradasInvalidasNoAlteranRepositorios" classname="servicios.SesionPizzeriaTest" time="0.005"/>
+  <testcase name="rechazoConservaStockYRegistraResultado" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="promocionYClientesDuplicadosConservanReglas" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="transicionesLiberanRepartidorYRespetanEstadoTerminal" classname="servicios.SesionPizzeriaTest" time="0.004"/>
+  <testcase name="pedidoEsperaRepartidorYReintentaTrasLiberacion" classname="servicios.SesionPizzeriaTest" time="0.003"/>
+  <testcase name="confirmacionActualizaRepositoriosCompartidos" classname="servicios.SesionPizzeriaTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

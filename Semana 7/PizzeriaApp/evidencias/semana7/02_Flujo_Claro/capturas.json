@@ -1,0 +1,16 @@
+{
+  "tema": "claro",
+  "archivos": [
+    "01_Cliente_validado.png",
+    "01b_Datos_cliente.png",
+    "02_Catalogo_seleccion.png",
+    "03_Promociones_semanales.png",
+    "04_Pedido_registrado.png",
+    "04b_Total_pedido.png",
+    "05_Pedido_en_camino.png",
+    "06_Jornada_entregado.png",
+    "07_Inventario_actualizado.png"
+  ],
+  "esperadas": 9,
+  "completo": true
+}

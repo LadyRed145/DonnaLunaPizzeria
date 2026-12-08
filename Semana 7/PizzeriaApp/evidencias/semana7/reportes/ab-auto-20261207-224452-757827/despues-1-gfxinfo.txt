@@ -1,0 +1,73 @@
+Applications Graphics Acceleration Info:
+Uptime: 1337616 Realtime: 1337616
+
+** Graphics info for pid 7829 [com.donnaluna.pizzeriaapp] **
+
+Stats since: 1183814060661ns
+Total frames rendered: 1464
+Janky frames: 252 (17.21%)
+Janky frames (legacy): 631 (43.10%)
+50th percentile: 18ms
+90th percentile: 48ms
+95th percentile: 65ms
+99th percentile: 150ms
+Number Missed Vsync: 42
+Number High input latency: 2007
+Number Slow UI thread: 128
+Number Slow bitmap uploads: 0
+Number Slow issue draw commands: 208
+Number Frame deadline missed: 252
+Number Frame deadline missed (legacy): 154
+HISTOGRAM: 5ms=0 6ms=0 7ms=1 8ms=0 9ms=0 10ms=0 11ms=0 12ms=0 13ms=1 14ms=1 15ms=2 16ms=639 17ms=76 18ms=21 19ms=27 20ms=9 21ms=14 22ms=21 23ms=30 24ms=71 25ms=77 26ms=76 27ms=35 28ms=23 29ms=22 30ms=20 31ms=20 32ms=53 34ms=20 36ms=12 38ms=6 40ms=6 42ms=8 44ms=12 46ms=7 48ms=56 53ms=13 57ms=6 61ms=5 65ms=15 69ms=4 73ms=3 77ms=3 81ms=5 85ms=6 89ms=2 93ms=2 97ms=3 101ms=3 105ms=2 109ms=2 113ms=1 117ms=3 121ms=0 125ms=0 129ms=2 133ms=1 150ms=9 200ms=2 250ms=0 300ms=1 350ms=2 400ms=1 450ms=0 500ms=0 550ms=0 600ms=0 650ms=0 700ms=1 750ms=0 800ms=0 850ms=0 900ms=0 950ms=0 1000ms=1 1050ms=0 1100ms=0 1150ms=0 1200ms=0 1250ms=0 1300ms=0 1350ms=0 1400ms=0 1450ms=0 1500ms=0 1550ms=0 1600ms=0 1650ms=0 1700ms=0 1750ms=0 1800ms=0 1850ms=0 1900ms=0 1950ms=0 2000ms=0 2050ms=0 2100ms=0 2150ms=0 2200ms=0 2250ms=0 2300ms=0 2350ms=0 2400ms=0 2450ms=0 2500ms=0 2550ms=0 2600ms=0 2650ms=0 2700ms=0 2750ms=0 2800ms=0 2850ms=0 2900ms=0 2950ms=0 3000ms=0 3050ms=0 3100ms=0 3150ms=0 3200ms=0 3250ms=0 3300ms=0 3350ms=0 3400ms=0 3450ms=0 3500ms=0 3550ms=0 3600ms=0 3650ms=0 3700ms=0 3750ms=0 3800ms=0 3850ms=0 3900ms=0 3950ms=0 4000ms=0 4050ms=0 4100ms=0 4150ms=0 4200ms=0 4250ms=0 4300ms=0 4350ms=0 4400ms=0 4450ms=0 4500ms=0 4550ms=0 4600ms=0 4650ms=0 4700ms=0 4750ms=0 4800ms=0 4850ms=0 4900ms=0 4950ms=0
+50th gpu percentile: 12ms
+90th gpu percentile: 20ms
+95th gpu percentile: 22ms
+99th gpu percentile: 4950ms
+GPU HISTOGRAM: 1ms=4 2ms=9 3ms=4 4ms=4 5ms=3 6ms=15 7ms=43 8ms=59 9ms=122 10ms=160 11ms=172 12ms=162 13ms=49 14ms=73 15ms=69 16ms=68 17ms=94 18ms=123 19ms=84 20ms=41 21ms=25 22ms=10 23ms=13 24ms=9 25ms=14 4950ms=35
+
+Pipeline=Skia (OpenGL)
+Memory policy:
+  Max surface area: 4096000
+  Max resource usage: 196.61MB (x48)
+  Background retention: 50% (altUiHidden = true)
+  GPU Context timeout: 10
+Contexts: 1 (stopped = 0)
+CPU Caches:
+  Glyph Cache: 408.12 KB (1 entry)
+  Glyph Count: 141 
+Total CPU memory usage:
+  417917 bytes, 408.12 KB (0.00 bytes is purgeable)
+GPU Caches:
+  Other:
+    Other: 47.34 KB (1 entry)
+  Scratch:
+    RenderTarget: 46.48 MB (6 entries)
+    Texture: 8.00 MB (3 entries)
+    Buffer Object: 206.00 KB (6 entries)
+Total GPU memory usage:
+  57390560 bytes, 54.73 MB (46.59 MB is purgeable)
+
+GraphicBufferAllocator buffers:
+            Handle |         Size |     W (Stride) x H | Layers |   Format |      Usage | Requestor
+    0x7fd5484399b0 |      unknown | 2560 (   0) x 1600 |      1 |        1 | 0x     b00 | VRI[MainActivity]#1(BLAST Consumer)1
+    0x7fd548439da0 |      unknown | 2560 (   0) x 1600 |      1 |        1 | 0x     b00 | VRI[MainActivity]#1(BLAST Consumer)1
+    0x7fd54843a740 |      unknown | 2560 (   0) x 1600 |      1 |        1 | 0x     b00 | VRI[MainActivity]#1(BLAST Consumer)1
+Total allocated by GraphicBufferAllocator (estimate): 0.00 KB
+Imported gralloc buffers:
++ name:VRI[MainActivity]#1(BLAST Consumer)1, id:209, size:16000.31KiB, w/h:2560x1600, usage: 0xb00, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
++ name:VRI[MainActivity]#1(BLAST Consumer)1, id:208, size:16000.31KiB, w/h:2560x1600, usage: 0xb00, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
++ name:VRI[MainActivity]#1(BLAST Consumer)1, id:207, size:16000.31KiB, w/h:2560x1600, usage: 0xb00, req fmt:1, fourcc/mod:875708993/0, dataspace: 0x8810000, compressed: false
+Total imported by gralloc: 48000.94KiB
+
+Profile data in ms:
+
+	com.donnaluna.pizzeriaapp/com.donnaluna.pizzeriaapp.MainActivity/android.view.ViewRootImpl@a553a84 (visibility=0)
+View hierarchy:
+
+  com.donnaluna.pizzeriaapp/com.donnaluna.pizzeriaapp.MainActivity/android.view.ViewRootImpl@a553a84
+  12 views, 22.20 kB of render nodes
+
+
+Total ViewRootImpl   : 1
+Total attached Views : 12
+Total RenderNode     : 22.20 kB (used) / 50.16 kB (capacity)

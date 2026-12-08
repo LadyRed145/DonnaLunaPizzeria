@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-08T01:08:55.569Z" hostname="cachyos-x8664" time="0.017">
+  <properties/>
+  <testcase name="clienteVacioNoPuedeIrAPizzas" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" time="0.001"/>
+  <testcase name="corregirCamposPermiteAvanzarSinRecrearViewModel" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" time="0.001"/>
+  <testcase name="eventosNoPermitenCantidadesInvalidasNiSaltarEntrega" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" time="0.011"/>
+  <testcase name="clienteValidoPuedeAvanzarAPizzasPeroNoAEntregaSinSeleccion" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" time="0.002"/>
+  <testcase name="noSePuedeAvanzarConCorreoErroneoAunqueLosObligatoriosSeanValidos" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" time="0.0"/>
+  <testcase name="clienteInvalidoNoPuedeSaltarAEntrega" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.NavegacionClienteTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

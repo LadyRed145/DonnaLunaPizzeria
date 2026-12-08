@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="servicios.ReglasPizzeriaTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-08T01:08:43.371Z" hostname="cachyos-x8664" time="0.031">
+  <properties/>
+  <testcase name="rechazoPorStockNoDescuentaIngredientes" classname="servicios.ReglasPizzeriaTest" time="0.003"/>
+  <testcase name="pedidoConCuatroPizzasAplicaDescuentoDiezPorCiento" classname="servicios.ReglasPizzeriaTest" time="0.003"/>
+  <testcase name="confirmacionPorStockDescuentaExactamenteIngredientes" classname="servicios.ReglasPizzeriaTest" time="0.0"/>
+  <testcase name="promocionSoloEnDiasVigentesYSobreProductosElegibles" classname="servicios.ReglasPizzeriaTest" time="0.017"/>
+  <testcase name="pedidoConUnaPizzaNoTieneDescuentoPorVolumen" classname="servicios.ReglasPizzeriaTest" time="0.001"/>
+  <testcase name="registroYJornadaAcumulanClientesYPedidos" classname="servicios.ReglasPizzeriaTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

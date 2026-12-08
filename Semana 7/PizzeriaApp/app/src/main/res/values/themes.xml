@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.PizzeriaApp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F8F3FA</item>
+    </style>
+</resources>

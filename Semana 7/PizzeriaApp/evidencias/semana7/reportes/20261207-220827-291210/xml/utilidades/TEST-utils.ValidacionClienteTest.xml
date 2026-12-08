@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="utils.ValidacionClienteTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-08T01:08:35.818Z" hostname="cachyos-x8664" time="0.155">
+  <properties/>
+  <testcase name="espaciosEnBlancoNoSeAceptanComoNombreNiDireccion" classname="utils.ValidacionClienteTest" time="0.035"/>
+  <testcase name="erroresSeRecalculanTrasCorregirLosDatos" classname="utils.ValidacionClienteTest" time="0.001"/>
+  <testcase name="formularioVacioBloqueaElAvance" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="telefonoMalFormadoBloqueaElAvance" classname="utils.ValidacionClienteTest" time="0.006"/>
+  <testcase name="nombreConTildesYApostrofesEsValido" classname="utils.ValidacionClienteTest" time="0.001"/>
+  <testcase name="direccionDemasiadoCortaYCorreoEnLugarDeDireccionSeRechazan" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="nombreConNumerosSeRechaza" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="correoMalFormadoBloqueaElAvance" classname="utils.ValidacionClienteTest" time="0.08"/>
+  <testcase name="datosValidosConOpcionalesVaciosPermitenContinuar" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
