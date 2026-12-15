@@ -1,0 +1,109 @@
+{
+  "validacion": "evidencias/semana8/reportes/20261214-064926-744348",
+  "ejecuciones_previas": 109,
+  "lint": {
+    "app": {
+      "errors": 0,
+      "warnings": 8,
+      "reglas": {
+        "AndroidGradlePluginVersion": 1,
+        "GradleDependency": 3,
+        "NewerVersionAvailable": 4
+      }
+    },
+    "datos": {
+      "errors": 0,
+      "warnings": 0,
+      "reglas": {}
+    },
+    "ui": {
+      "errors": 0,
+      "warnings": 0,
+      "reglas": {}
+    },
+    "utilidades": {
+      "errors": 0,
+      "warnings": 0,
+      "reglas": {}
+    }
+  },
+  "lecturas": {
+    "inicial": {
+      "ruta_privada": "/data/user/0/com.donnaluna.pizzeriaapp",
+      "archivos": [
+        "donna_luna.db",
+        "donna_luna.db-shm",
+        "donna_luna.db-wal"
+      ],
+      "bytes": {
+        "donna_luna.db": 4096,
+        "donna_luna.db-wal": 32992
+      },
+      "tablas": [
+        "android_metadata",
+        "sesion_persistida",
+        "room_master_table"
+      ],
+      "filas": 0,
+      "diagnostico": "La tabla existe, pero no hay jornada con id=1"
+    },
+    "despues_de_operar": {
+      "ruta_privada": "/data/user/0/com.donnaluna.pizzeriaapp",
+      "archivos": [
+        "donna_luna.db",
+        "donna_luna.db-shm",
+        "donna_luna.db-wal"
+      ],
+      "bytes": {
+        "donna_luna.db": 4096,
+        "donna_luna.db-wal": 41232
+      },
+      "tablas": [
+        "android_metadata",
+        "sesion_persistida",
+        "room_master_table"
+      ],
+      "filas": 1,
+      "diagnostico": "Jornada encontrada",
+      "revision": 2,
+      "pedidos": 1
+    },
+    "tras_reinicio": {
+      "ruta_privada": "/data/user/0/com.donnaluna.pizzeriaapp",
+      "archivos": [
+        "donna_luna.db",
+        "donna_luna.db-shm",
+        "donna_luna.db-wal"
+      ],
+      "bytes": {
+        "donna_luna.db": 4096,
+        "donna_luna.db-wal": 41232
+      },
+      "tablas": [
+        "android_metadata",
+        "sesion_persistida",
+        "room_master_table"
+      ],
+      "filas": 1,
+      "diagnostico": "Jornada encontrada",
+      "revision": 2,
+      "pedidos": 1
+    }
+  },
+  "instrumentadas": {
+    "confirmar_y_avanzar_en_base_real": "INSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.AuditoriaProcesoRealTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=\ncom.donnaluna.pizzeriaapp.AuditoriaProcesoRealTest:\nINSTRUMENTATION_STATUS: test=confirmar_y_avanzar_en_base_real\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.AuditoriaProcesoRealTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=confirmar_y_avanzar_en_base_real\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_RESULT: stream=\n\nTime: 7.498\n\nOK (1 test)\n\n\nINSTRUMENTATION_CODE: -1\n\n",
+    "recuperar_en_proceso_nuevo": "INSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.AuditoriaProcesoRealTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=\ncom.donnaluna.pizzeriaapp.AuditoriaProcesoRealTest:\nINSTRUMENTATION_STATUS: test=recuperar_en_proceso_nuevo\nINSTRUMENTATION_STATUS_CODE: 1\nINSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.AuditoriaProcesoRealTest\nINSTRUMENTATION_STATUS: current=1\nINSTRUMENTATION_STATUS: id=AndroidJUnitRunner\nINSTRUMENTATION_STATUS: numtests=1\nINSTRUMENTATION_STATUS: stream=.\nINSTRUMENTATION_STATUS: test=recuperar_en_proceso_nuevo\nINSTRUMENTATION_STATUS_CODE: 0\nINSTRUMENTATION_RESULT: stream=\n\nTime: 3.742\n\nOK (1 test)\n\n\nINSTRUMENTATION_CODE: -1\n\n"
+  },
+  "pedido": {
+    "id": 1001,
+    "uuid": "e425f22c-9d6b-4c3e-b03b-798011de88c5",
+    "estado": "LISTO"
+  },
+  "revision": 2,
+  "proceso_detenido": true,
+  "integridad_sqlite": "OK",
+  "estado": "OK",
+  "recuperacion_ui_automatizada": "OK",
+  "jornada_sin_cambios_tras_reinicio": true,
+  "ejecuciones_auditoria": 2
+}

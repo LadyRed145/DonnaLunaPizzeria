@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.donnaluna.pizzeriaapp/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.donnaluna.pizzeriaapp/.MainActivity
+TotalTime: 952
+WaitTime: 954
+Complete

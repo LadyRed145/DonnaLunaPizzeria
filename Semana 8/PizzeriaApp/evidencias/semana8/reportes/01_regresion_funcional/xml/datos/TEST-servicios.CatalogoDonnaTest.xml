@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="servicios.CatalogoDonnaTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-15T02:20:19.940Z" hostname="cachyos-x8664" time="0.331">
+  <properties/>
+  <testcase name="catalogoCompletoSinDuplicados" classname="servicios.CatalogoDonnaTest" time="0.172"/>
+  <testcase name="promocionSemanalConVolumenNoReduceComplementos" classname="servicios.CatalogoDonnaTest" time="0.105"/>
+  <testcase name="bebidasYDonnasNoActivanDescuentoDePizzas" classname="servicios.CatalogoDonnaTest" time="0.003"/>
+  <testcase name="volumenSoloReduceSubtotalDePizzas" classname="servicios.CatalogoDonnaTest" time="0.001"/>
+  <testcase name="cantidadesMixtasRespetanLimiteTotal" classname="servicios.CatalogoDonnaTest" time="0.0"/>
+  <testcase name="stockCompartidoDescuentaTodasLasPorciones" classname="servicios.CatalogoDonnaTest" time="0.011"/>
+  <testcase name="faltanteDeComplementosNoDescuentaNingunProducto" classname="servicios.CatalogoDonnaTest" time="0.001"/>
+  <testcase name="conservaPizzasOriginalesYRecetasValidas" classname="servicios.CatalogoDonnaTest" time="0.002"/>
+  <testcase name="pedidoSoloDeComplementosEsValidoEnDominio" classname="servicios.CatalogoDonnaTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

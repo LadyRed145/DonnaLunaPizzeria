@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-15T02:20:25.903Z" hostname="cachyos-x8664" time="0.225">
+  <properties/>
+  <testcase name="stockExternoObsoletoBloqueaPasoYPermiteCorregir" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.153"/>
+  <testcase name="limiteGlobalSeRespetaEntreDistintosProductos" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.036"/>
+  <testcase name="piñaCompartidaBloqueaJugoYLiberaAlQuitarPizza" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <testcase name="seleccionMixtaConservaCategoriasYDescuentoSoloPizzas" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <testcase name="limiteDeUnidadesIncluyeComplementosYAdmitePedidoSinPizzas" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.023"/>
+  <testcase name="catalogoSeObtieneDelContratoSinModificarInventario" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.001"/>
+  <testcase name="seleccionExponeCopiaYErrorSeActualizaAlEditar" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <testcase name="descuentoSigueElUmbralAlAgregarYQuitar" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.0"/>
+  <testcase name="lecheCompartidaEntreCapuccinoYBatido" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <testcase name="recetaAlternaNoSustituyeElProductoAutorizado" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.ConsultaViewModelTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

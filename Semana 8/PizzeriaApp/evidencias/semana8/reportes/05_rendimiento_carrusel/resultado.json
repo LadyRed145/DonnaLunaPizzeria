@@ -1,0 +1,30 @@
+{
+  "metodo": "30 segundos en Inicio, arranque en frío, APK debug; distinta frecuencia de transición intencional",
+  "antes": {
+    "frames": 1651,
+    "jank": 96,
+    "jank_pct": 5.81,
+    "p50_ms": 25,
+    "p90_ms": 40,
+    "p95_ms": 48,
+    "p99_ms": 81,
+    "arranque_total_ms": 952,
+    "tema": "Night mode: yes",
+    "segundos": 30,
+    "dispositivo": "emulator-5554"
+  },
+  "despues": {
+    "frames": 1731,
+    "jank": 34,
+    "jank_pct": 1.96,
+    "p50_ms": 22,
+    "p90_ms": 27,
+    "p95_ms": 31,
+    "p99_ms": 53,
+    "arranque_total_ms": 936,
+    "tema": "Night mode: yes",
+    "segundos": 30,
+    "dispositivo": "emulator-5554"
+  },
+  "regresion": "OK"
+}

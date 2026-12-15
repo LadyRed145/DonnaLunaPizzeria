@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="utils.ValidacionClienteTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-15T02:43:49.153Z" hostname="cachyos-x8664" time="0.086">
+  <properties/>
+  <testcase name="espaciosEnBlancoNoSeAceptanComoNombreNiDireccion" classname="utils.ValidacionClienteTest" time="0.009"/>
+  <testcase name="erroresSeRecalculanTrasCorregirLosDatos" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="entregaAceptaZonasConocidasYNotasMultilinea" classname="utils.ValidacionClienteTest" time="0.021"/>
+  <testcase name="formularioVacioBloqueaElAvance" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="notasRespetanLimiteYRechazanControlesSinSilenciarErrores" classname="utils.ValidacionClienteTest" time="0.001"/>
+  <testcase name="telefonoMalFormadoBloqueaElAvance" classname="utils.ValidacionClienteTest" time="0.005"/>
+  <testcase name="nombreConTildesYApostrofesEsValido" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="nombreYDireccionRespetanLimites" classname="utils.ValidacionClienteTest" time="0.001"/>
+  <testcase name="direccionDemasiadoCortaYCorreoEnLugarDeDireccionSeRechazan" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="nombreConNumerosSeRechaza" classname="utils.ValidacionClienteTest" time="0.001"/>
+  <testcase name="controlesInvisiblesNoSeAceptanEnCamposDeUnaLinea" classname="utils.ValidacionClienteTest" time="0.039"/>
+  <testcase name="correoMalFormadoBloqueaElAvance" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="opcionalesVaciosNoOcultanCaracteresDeControl" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <testcase name="datosValidosConOpcionalesVaciosPermitenContinuar" classname="utils.ValidacionClienteTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

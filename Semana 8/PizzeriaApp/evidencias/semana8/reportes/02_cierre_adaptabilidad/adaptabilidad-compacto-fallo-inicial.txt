@@ -1,0 +1,58 @@
+INSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.RegresionTemasTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+com.donnaluna.pizzeriaapp.RegresionTemasTest:
+INSTRUMENTATION_STATUS: test=inicio_real_y_navegacion_validada
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.RegresionTemasTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=inicio_real_y_navegacion_validada
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.RegresionTemasTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=pedido_real_actualiza_panel_y_avanza_hasta_entregado
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=com.donnaluna.pizzeriaapp.RegresionTemasTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=2
+INSTRUMENTATION_STATUS: stack=androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 20000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.donnaluna.pizzeriaapp.RegresionTemasTest.esperarTexto(RegresionTemasTest.kt:94)
+	at com.donnaluna.pizzeriaapp.RegresionTemasTest.pedido_real_actualiza_panel_y_avanza_hasta_entregado(RegresionTemasTest.kt:240)
+
+INSTRUMENTATION_STATUS: stream=
+Error in pedido_real_actualiza_panel_y_avanza_hasta_entregado(com.donnaluna.pizzeriaapp.RegresionTemasTest):
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 20000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.donnaluna.pizzeriaapp.RegresionTemasTest.esperarTexto(RegresionTemasTest.kt:94)
+	at com.donnaluna.pizzeriaapp.RegresionTemasTest.pedido_real_actualiza_panel_y_avanza_hasta_entregado(RegresionTemasTest.kt:240)
+
+INSTRUMENTATION_STATUS: test=pedido_real_actualiza_panel_y_avanza_hasta_entregado
+INSTRUMENTATION_STATUS_CODE: -2
+INSTRUMENTATION_RESULT: stream=
+
+Time: 36.209
+There was 1 failure:
+1) pedido_real_actualiza_panel_y_avanza_hasta_entregado(com.donnaluna.pizzeriaapp.RegresionTemasTest)
+androidx.compose.ui.test.ComposeTimeoutException: Condition still not satisfied after 20000 ms
+	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:887)
+	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntil(AndroidComposeTestRule.android.kt:482)
+	at com.donnaluna.pizzeriaapp.RegresionTemasTest.esperarTexto(RegresionTemasTest.kt:94)
+	at com.donnaluna.pizzeriaapp.RegresionTemasTest.pedido_real_actualiza_panel_y_avanza_hasta_entregado(RegresionTemasTest.kt:240)
+
+FAILURES!!!
+Tests run: 2,  Failures: 1
+
+
+INSTRUMENTATION_CODE: -1

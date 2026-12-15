@@ -1,0 +1,94 @@
+{
+  "fecha": "20261214-232001-809902",
+  "modo": "completo",
+  "gradle_segundos": 34.983,
+  "unitarias": {
+    "datos": {
+      "tests": 43,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.49
+    },
+    "utilidades": {
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.198
+    },
+    "ui": {
+      "tests": 38,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.574
+    }
+  },
+  "total": {
+    "tests": 98,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "lint": {
+    "app": {
+      "errors": 0,
+      "warnings": 13
+    },
+    "datos": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "utilidades": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "ui": {
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "instrumentadas": [
+    {
+      "modelo": "sdk_gphone64_x86_64",
+      "serial": "emulator-5554",
+      "api": "37",
+      "tema": "claro",
+      "exitosas": 49,
+      "por_clase": {
+        "com.donnaluna.pizzeriaapp.RegresionTemasTest": 14,
+        "com.donnaluna.pizzeriaapp.TransicionesDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.PersistenciaRoomTest": 17,
+        "com.donnaluna.pizzeriaapp.ActivitiesDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.AvisosDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.ProveedorDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.ReceptorWifiDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.EnlacesDonnaTest": 3
+      },
+      "segundos": 157.969,
+      "registro": "instrumentadas-sdk_gphone64_x86_64_emulator-5554-claro.txt"
+    },
+    {
+      "modelo": "sdk_gphone64_x86_64",
+      "serial": "emulator-5554",
+      "api": "37",
+      "tema": "oscuro",
+      "exitosas": 49,
+      "por_clase": {
+        "com.donnaluna.pizzeriaapp.RegresionTemasTest": 14,
+        "com.donnaluna.pizzeriaapp.TransicionesDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.PersistenciaRoomTest": 17,
+        "com.donnaluna.pizzeriaapp.ActivitiesDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.AvisosDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.ProveedorDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.ReceptorWifiDonnaTest": 3,
+        "com.donnaluna.pizzeriaapp.EnlacesDonnaTest": 3
+      },
+      "segundos": 132.372,
+      "registro": "instrumentadas-sdk_gphone64_x86_64_emulator-5554-oscuro.txt"
+    }
+  ],
+  "ejecuciones_instrumentadas_exitosas": 98,
+  "estado": "OK"
+}

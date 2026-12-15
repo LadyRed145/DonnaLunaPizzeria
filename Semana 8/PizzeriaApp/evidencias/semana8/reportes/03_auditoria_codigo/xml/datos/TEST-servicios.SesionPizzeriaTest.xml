@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="servicios.SesionPizzeriaTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-15T02:43:53.813Z" hostname="cachyos-x8664" time="0.018">
+  <properties/>
+  <testcase name="repartidorNoAceptaZonaDesconocidaComoCentro" classname="servicios.SesionPizzeriaTest" time="0.003"/>
+  <testcase name="claveRepetidaNoConsumeStockNiRegistraOtroPedido" classname="servicios.SesionPizzeriaTest" time="0.003"/>
+  <testcase name="entradasInvalidasNoAlteranRepositorios" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="claveDePedidoRechazadoTambienImpideDuplicacion" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="rechazoConservaStockYRegistraResultado" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="promocionYClientesDuplicadosConservanReglas" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="transicionesLiberanRepartidorYRespetanEstadoTerminal" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="pedidoEsperaRepartidorYReintentaTrasLiberacion" classname="servicios.SesionPizzeriaTest" time="0.003"/>
+  <testcase name="confirmacionActualizaRepositoriosCompartidos" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <testcase name="zonaYNotasInvalidasNoAlteranLaJornada" classname="servicios.SesionPizzeriaTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

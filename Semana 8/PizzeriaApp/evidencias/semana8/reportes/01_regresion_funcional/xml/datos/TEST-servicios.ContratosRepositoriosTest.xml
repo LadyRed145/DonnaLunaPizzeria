@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="servicios.ContratosRepositoriosTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-12-15T02:20:20.286Z" hostname="cachyos-x8664" time="0.066">
+  <properties/>
+  <testcase name="ultimoClienteNoRetrocedeAlRepetirRegistroAnterior" classname="servicios.ContratosRepositoriosTest" time="0.002"/>
+  <testcase name="indicePedidosConservaOrdenEIdentidadTrasMuchosRegistros" classname="servicios.ContratosRepositoriosTest" time="0.021"/>
+  <testcase name="pedidosConservanZonaYRechazanIdentificadoresDuplicados" classname="servicios.ContratosRepositoriosTest" time="0.006"/>
+  <testcase name="pedidosClasificanEstadosSinDuplicarRegistros" classname="servicios.ContratosRepositoriosTest" time="0.0"/>
+  <testcase name="clientesNoCompartenDatosEntreInstancias" classname="servicios.ContratosRepositoriosTest" time="0.001"/>
+  <testcase name="productosRechazanCantidadInvalidaSinModificarStock" classname="servicios.ContratosRepositoriosTest" time="0.001"/>
+  <testcase name="productosDescuentanIngredientesCompartidosDeUnLote" classname="servicios.ContratosRepositoriosTest" time="0.001"/>
+  <testcase name="sesionUsaRepositoriosInyectadosMedianteSusContratos" classname="servicios.ContratosRepositoriosTest" time="0.032"/>
+  <testcase name="productosInformanFaltantesSinModificarStock" classname="servicios.ContratosRepositoriosTest" time="0.0"/>
+  <testcase name="clientesNormalizanIdentidadYConservanUltimoRegistro" classname="servicios.ContratosRepositoriosTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

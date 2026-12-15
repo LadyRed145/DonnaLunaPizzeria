@@ -1,0 +1,59 @@
+{
+  "estado": "OK",
+  "unitarias": 98,
+  "instrumentadas": 98,
+  "regresion_reutilizada": true,
+  "sha256_apk_produccion": "cc20e9e48c7fc35671521e6cf3130dcac207c37c080ff28d6f3eec5fce8b50ba",
+  "recontrol_panel": 6,
+  "adaptabilidad": [
+    {
+      "perfil": "compacto",
+      "resolucion": "720x1280",
+      "densidad_dpi": 320,
+      "tema": "claro",
+      "pruebas": 2
+    },
+    {
+      "perfil": "tablet_simulada",
+      "resolucion": "1200x1920",
+      "densidad_dpi": 240,
+      "tema": "oscuro",
+      "pruebas": 2
+    }
+  ],
+  "wifi_real": 1,
+  "rendimiento": null,
+  "capturas": [
+    "compacto_claro_01_inicio.png",
+    "compacto_claro_02_cliente.png",
+    "compacto_claro_03_menu.png",
+    "compacto_claro_04_entrega.png",
+    "compacto_claro_05_confirmacion.png",
+    "compacto_claro_06_jornada.png",
+    "normal_claro_01_inicio.png",
+    "normal_claro_02_cliente.png",
+    "normal_claro_03_menu.png",
+    "normal_claro_04_entrega.png",
+    "normal_claro_05_confirmacion.png",
+    "normal_claro_06_jornada.png",
+    "normal_claro_07_pedidos.png",
+    "normal_claro_08_reparto.png",
+    "normal_claro_09_servicio_notificacion.png",
+    "normal_oscuro_01_inicio.png",
+    "normal_oscuro_02_cliente.png",
+    "normal_oscuro_03_menu.png",
+    "normal_oscuro_04_entrega.png",
+    "normal_oscuro_05_confirmacion.png",
+    "normal_oscuro_06_jornada.png",
+    "normal_oscuro_07_pedidos.png",
+    "normal_oscuro_08_reparto.png",
+    "normal_oscuro_09_servicio_notificacion.png",
+    "tablet_simulada_oscuro_01_inicio.png",
+    "tablet_simulada_oscuro_02_cliente.png",
+    "tablet_simulada_oscuro_03_menu.png",
+    "tablet_simulada_oscuro_04_entrega.png",
+    "tablet_simulada_oscuro_05_confirmacion.png",
+    "tablet_simulada_oscuro_06_jornada.png",
+    "wifi_claro_10_evento_wifi_real.png"
+  ]
+}

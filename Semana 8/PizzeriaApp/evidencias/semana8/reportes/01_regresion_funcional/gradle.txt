@@ -1,0 +1,275 @@
+> Task :datos:preBuild UP-TO-DATE
+> Task :datos:preDebugBuild UP-TO-DATE
+> Task :datos:generateDebugResources
+> Task :datos:packageDebugResources
+> Task :datos:processDebugNavigationResources
+> Task :utilidades:preBuild UP-TO-DATE
+> Task :utilidades:preDebugBuild UP-TO-DATE
+> Task :utilidades:generateDebugResources
+> Task :utilidades:packageDebugResources
+> Task :utilidades:processDebugNavigationResources
+> Task :datos:parseDebugLocalResources
+> Task :utilidades:javaPreCompileDebug
+> Task :utilidades:parseDebugLocalResources
+> Task :datos:generateDebugRFile
+> Task :datos:preDebugUnitTestBuild UP-TO-DATE
+> Task :utilidades:preDebugUnitTestBuild UP-TO-DATE
+> Task :datos:javaPreCompileDebugUnitTest
+> Task :ui:preBuild UP-TO-DATE
+> Task :ui:preDebugBuild UP-TO-DATE
+> Task :utilidades:javaPreCompileDebugUnitTest
+> Task :utilidades:generateDebugRFile
+> Task :ui:generateDebugResources
+> Task :datos:javaPreCompileDebug
+> Task :datos:generateDebugUnitTestStubRFile
+> Task :utilidades:generateDebugUnitTestStubRFile
+> Task :ui:packageDebugResources
+> Task :ui:processDebugNavigationResources
+> Task :ui:preDebugUnitTestBuild UP-TO-DATE
+> Task :ui:javaPreCompileDebug
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :ui:javaPreCompileDebugUnitTest
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :ui:parseDebugLocalResources
+> Task :app:packageDebugResources
+> Task :ui:generateDebugRFile
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :datos:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebug
+> Task :datos:mergeDebugAssets
+> Task :ui:generateDebugAssets UP-TO-DATE
+> Task :ui:mergeDebugAssets
+> Task :utilidades:generateDebugAssets UP-TO-DATE
+> Task :utilidades:mergeDebugAssets
+> Task :app:parseDebugLocalResources
+> Task :ui:generateDebugUnitTestStubRFile
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:generateDebugRFile
+> Task :utilidades:compileDebugKotlin
+> Task :app:generateDebugGlobalSynthetics
+> Task :utilidades:compileDebugJavaWithJavac NO-SOURCE
+> Task :utilidades:bundleLibRuntimeToJarDebug
+> Task :utilidades:bundleLibCompileToJarDebug
+> Task :utilidades:compressDebugJavaRes
+> Task :app:desugarDebugFileDependencies
+> Task :datos:writeDebugAarMetadata
+> Task :ui:writeDebugAarMetadata
+> Task :utilidades:bundleLibRuntimeToDirDebug
+> Task :utilidades:writeDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugDuplicateClasses
+> Task :app:compileDebugNavigationResources
+> Task :app:checkDebugAarMetadata
+> Task :utilidades:compileDebugUnitTestKotlin
+> Task :utilidades:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :utilidades:compressDebugUnitTestJavaRes
+> Task :utilidades:extractDebugUnitTestJavaRes
+> Task :app:mergeDebugResources
+> Task :utilidades:testDebugUnitTest
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :datos:extractDeepLinksDebug
+> Task :ui:extractDeepLinksDebug
+> Task :datos:processDebugManifest
+> Task :utilidades:extractDeepLinksDebug
+> Task :ui:processDebugManifest
+> Task :utilidades:processDebugManifest
+> Task :datos:mapDebugSourceSetPaths
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :datos:compileDebugLibraryResources
+> Task :ui:mapDebugSourceSetPaths
+> Task :app:processDebugManifestForPackage
+> Task :utilidades:mapDebugSourceSetPaths
+> Task :utilidades:compileDebugLibraryResources
+> Task :app:mergeDebugJniLibFolders
+> Task :datos:mergeDebugJniLibFolders
+> Task :ui:compileDebugLibraryResources
+> Task :datos:mergeDebugNativeLibs NO-SOURCE
+> Task :datos:copyDebugJniLibsProjectOnly
+> Task :ui:mergeDebugJniLibFolders
+> Task :ui:mergeDebugNativeLibs NO-SOURCE
+> Task :ui:copyDebugJniLibsProjectOnly
+> Task :utilidades:mergeDebugJniLibFolders
+> Task :utilidades:mergeDebugNativeLibs NO-SOURCE
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :utilidades:copyDebugJniLibsProjectOnly
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:generateDebugAndroidTestResources
+> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:packageDebugAndroidTestResources
+> Task :app:processDebugAndroidTestNavigationResources
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:parseDebugAndroidTestLocalResources
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:generateDebugAndroidTestRFile
+> Task :app:processDebugResources
+> Task :datos:kspDebugKotlin
+> Task :app:generateDebugAndroidTestGlobalSynthetics
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:compileDebugAndroidTestNavigationResources
+> Task :app:mergeDebugAndroidTestManifest
+> Task :app:processDebugAndroidTestManifest
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :ui:extractDeepLinksForAarDebug
+> Task :ui:checkDebugAarMetadata
+> Task :ui:prepareDebugArtProfile
+> Task :ui:prepareLintJarForPublish
+> Task :datos:checkDebugAarMetadata
+> Task :datos:extractDebugAnnotations
+> Task :datos:extractDeepLinksForAarDebug
+> Task :datos:prepareDebugArtProfile
+> Task :datos:prepareLintJarForPublish
+> Task :datos:writeDebugLintModelMetadata
+> Task :ui:writeDebugLintModelMetadata
+> Task :app:extractProguardFiles
+> Task :datos:extractProguardFiles
+> Task :utilidades:createFullJarDebug
+> Task :utilidades:extractProguardFiles
+> Task :utilidades:generateDebugLintModel
+> Task :utilidades:prepareLintJarForPublish
+> Task :ui:extractProguardFiles
+> Task :utilidades:checkDebugAarMetadata
+> Task :utilidades:extractDebugAnnotations
+> Task :utilidades:extractDeepLinksForAarDebug
+> Task :utilidades:mergeDebugGeneratedProguardFiles
+> Task :utilidades:mergeDebugConsumerProguardFiles
+> Task :utilidades:prepareDebugArtProfile
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :utilidades:writeDebugLintModelMetadata
+> Task :utilidades:mergeDebugJavaResource
+> Task :utilidades:syncDebugLibJars
+> Task :utilidades:bundleDebugLocalLintAar
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :datos:preDebugAndroidTestBuild UP-TO-DATE
+> Task :ui:preDebugAndroidTestBuild UP-TO-DATE
+> Task :utilidades:preDebugAndroidTestBuild UP-TO-DATE
+> Task :app:processDebugAndroidTestResources
+> Task :utilidades:generateDebugAndroidTestLintModel
+> Task :utilidades:generateDebugUnitTestLintModel
+> Task :utilidades:generateDebugLintReportModel
+> Task :utilidades:lintAnalyzeDebugAndroidTest
+> Task :utilidades:lintAnalyzeDebugUnitTest
+> Task :app:l8DexDesugarLibDebug
+> Task :utilidades:lintAnalyzeDebug
+> Task :utilidades:lintReportDebug
+> Task :utilidades:lintDebug
+> Task :app:mergeExtDexDebug
+> Task :datos:compileDebugKotlin
+> Task :datos:compileDebugJavaWithJavac NO-SOURCE
+> Task :datos:bundleLibRuntimeToJarDebug
+> Task :datos:compressDebugJavaRes
+> Task :datos:bundleLibCompileToJarDebug
+> Task :datos:bundleLibRuntimeToDirDebug
+> Task :ui:extractDebugAnnotations
+> Task :datos:mergeDebugGeneratedProguardFiles
+> Task :datos:mergeDebugConsumerProguardFiles
+> Task :datos:mergeDebugJavaResource
+> Task :datos:createFullJarDebug
+> Task :datos:syncDebugLibJars
+> Task :datos:bundleDebugLocalLintAar
+> Task :datos:generateDebugLintModel
+> Task :datos:generateDebugAndroidTestLintModel
+> Task :datos:generateDebugUnitTestLintModel
+> Task :datos:generateDebugLintReportModel
+> Task :datos:kspDebugUnitTestKotlin
+> Task :datos:lintAnalyzeDebugAndroidTest
+> Task :datos:compileDebugUnitTestKotlin
+> Task :datos:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :datos:compressDebugUnitTestJavaRes
+> Task :datos:extractDebugUnitTestJavaRes
+> Task :datos:lintAnalyzeDebugUnitTest
+> Task :datos:testDebugUnitTest
+> Task :ui:compileDebugKotlin
+> Task :ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :ui:compressDebugJavaRes
+> Task :ui:bundleLibRuntimeToJarDebug
+> Task :ui:bundleLibCompileToJarDebug
+> Task :ui:bundleLibRuntimeToDirDebug
+> Task :ui:mergeDebugGeneratedProguardFiles
+> Task :ui:mergeDebugConsumerProguardFiles
+> Task :ui:mergeDebugJavaResource
+> Task :ui:createFullJarDebug
+> Task :ui:syncDebugLibJars
+> Task :ui:bundleDebugLocalLintAar
+> Task :ui:generateDebugLintModel
+> Task :ui:generateDebugAndroidTestLintModel
+> Task :ui:generateDebugUnitTestLintModel
+> Task :datos:lintAnalyzeDebug
+> Task :ui:generateDebugLintReportModel
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:mergeLibDexDebug
+> Task :ui:lintAnalyzeDebugAndroidTest
+> Task :datos:lintReportDebug
+> Task :datos:lintDebug
+> Task :ui:compileDebugUnitTestKotlin
+> Task :ui:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :ui:compressDebugUnitTestJavaRes
+> Task :ui:extractDebugUnitTestJavaRes
+> Task :app:compileDebugKotlin
+> Task :ui:lintAnalyzeDebugUnitTest
+> Task :ui:testDebugUnitTest
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:compressDebugJavaRes
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestJavaWithJavac NO-SOURCE
+> Task :app:compressDebugAndroidTestJavaRes
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:packageDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+> Task :app:assembleDebugAndroidTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :ui:lintAnalyzeDebug
+> Task :ui:lintReportDebug
+> Task :ui:lintDebug
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///home/natalia/Archivos/Desarrollo%20App%20Móviles%20I/Semana%208/PizzeriaApp/app/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///home/natalia/Archivos/Desarrollo%20App%20Móviles%20I/Semana%208/PizzeriaApp/app/build/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+
+[Incubating] Problems report is available at: file:///home/natalia/Archivos/Desarrollo%20App%20M%C3%B3viles%20I/Semana%208/PizzeriaApp/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.9.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 34s
+220 actionable tasks: 220 executed

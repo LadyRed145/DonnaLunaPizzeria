@@ -1,0 +1,33 @@
+{
+  "estado": "APROBADA",
+  "dispositivo": "emulator-5554",
+  "usuario_android": "0",
+  "escenarios": {
+    "autorizado": {
+      "uid_cliente": 10237,
+      "uid_proveedor": 10235,
+      "firma_igual": true,
+      "permiso_concedido": true,
+      "filas": 1
+    },
+    "sin_permiso": {
+      "uid_cliente": 10238,
+      "uid_proveedor": 10235,
+      "firma_igual": true,
+      "permiso_concedido": false,
+      "filas": 0
+    },
+    "firma_distinta": {
+      "uid_cliente": 10239,
+      "uid_proveedor": 10235,
+      "firma_igual": false,
+      "permiso_concedido": false,
+      "filas": 0
+    }
+  },
+  "limpieza": {
+    "com.donnaluna.auditipc.t6743ef650e29.firmadistinta": "desinstalada",
+    "com.donnaluna.auditipc.t6743ef650e29.sinpermiso": "desinstalada",
+    "com.donnaluna.auditipc.t6743ef650e29.autorizado": "desinstalada"
+  }
+}

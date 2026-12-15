@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-15T02:43:58.640Z" hostname="cachyos-x8664" time="0.434">
+  <properties/>
+  <testcase name="avanzarPedidoMantieneProgresoYEstadoTerminal" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.393"/>
+  <testcase name="actualizarNoDuplicaCargaNiAceptaConfirmacionObsoleta" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.006"/>
+  <testcase name="rechazoNoReduceStockNiSimulaEntrega" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.009"/>
+  <testcase name="pedidoReemplazaCargaAnteriorYPublicaDatosReales" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.012"/>
+  <testcase name="juevesPermiteConfirmarSinPromocionYActualizaPanel" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.007"/>
+  <testcase name="cargaInicialObservableYNoDuplicada" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.003"/>
+  <testcase name="menuPermiteConsultarPanelYConservaFormularioYSeleccion" classname="com.donnaluna.pizzeriaapp.ui.viewmodel.IntegracionResumenTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

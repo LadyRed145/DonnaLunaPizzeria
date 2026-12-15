@@ -1,0 +1,18 @@
+# Configuración local y cachés de Android Studio/Gradle
+.gradle/
+.idea/
+.kotlin/
+local.properties
+**/build/
+.cxx/
+.externalNativeBuild/
+*.iml
+*.bak
+*.bak.*
+*.zip
+*.jks
+*.keystore
+.env
+.env.*
+.DS_Store
+# El wrapper, fuentes y evidencias de la semana sí se versionan.

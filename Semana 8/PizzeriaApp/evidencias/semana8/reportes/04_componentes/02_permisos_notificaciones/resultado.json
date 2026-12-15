@@ -1,0 +1,9 @@
+{
+  "estado": "OK",
+  "permiso_original": false,
+  "pruebas": {
+    "denegado": true,
+    "concedido": true
+  },
+  "restaurado": true
+}
