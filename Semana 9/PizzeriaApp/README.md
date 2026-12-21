@@ -157,4 +157,4 @@ SHA-256 del APK validado: `64453f886b2372e698075c20879698f96a730f97b41d387803d10
 
 El ZIP académico incluye el APK y las 227 fuentes. Este README público resume la matriz original y el recorrido final adicional, sin atribuir una recompilación de producción inexistente. El repositorio público omite las credenciales demo, el APK y todas las capturas de la galería académica como medida de privacidad. El código, recursos visuales de la aplicación, pruebas y migraciones sí se conservan. Las cuentas de demostración, las pruebas que las requieren y el índice visual completo solamente están disponibles en la entrega académica. Kaltura se graba y entrega personalmente.
 
-Restaurar el intervalo de Cron a cinco minutos después del video con `supabase/verificaciones/restaurar_cron_despues_demo.sql`; después de la evaluación, revocar las cuentas de demostración. No modificar FireHold ni semanas anteriores.
+Restaurar el intervalo de Cron a cinco minutos después del video con `supabase/verificaciones/restaurar_cron_despues_demo.sql`; después de la evaluación, revocar las cuentas de demostración. No modificar semanas anteriores.
