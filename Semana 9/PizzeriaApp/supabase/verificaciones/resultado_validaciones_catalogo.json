@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-20",
+  "migracion": "20261220220523_donna_s9_validaciones_catalogo",
+  "estado": "OK",
+  "resultado": "OK: validaciones, tamaños/recetas, CRUD y replay; transacción revertida",
+  "verificacion_posterior": {
+    "tablas_con_rls": 13,
+    "cron_activo": 1,
+    "fixtures_auth_persistentes": 0,
+    "fixtures_clientes_persistentes": 0,
+    "variantes_activas": 38,
+    "variantes_pizza": {
+      "ESTANDAR": 5,
+      "INDIVIDUAL": 5,
+      "MEDIANA": 5,
+      "FAMILIAR": 5
+    }
+  },
+  "alcance": "Consulta y prueba RPC real contra Supabase; sin persistir fixtures. Las secuencias pueden avanzar aun con rollback. No acredita una prueba visual del APK.",
+  "regresion_roles_avisos": "OK: recordatorio, aislamiento, repartidor, transiciones, idempotencia, historial, avisos y publicación; transacción revertida"
+}

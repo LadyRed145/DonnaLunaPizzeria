@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-20",
+  "estado": "OK",
+  "alcance": "Supabase Donna Luna; fixtures de QA ficticios dentro de una transacción revertida",
+  "resultado": "OK: recordatorio, aislamiento, repartidor, transiciones, idempotencia, historial, avisos y publicación; transacción revertida",
+  "persistentes": {
+    "cuentas_qa": 0,
+    "pedidos_qa": 0,
+    "repartidores_qa": 0,
+    "operaciones_qa": 0
+  },
+  "sql_sha256": "6384ec07bf59c08e3180702503e4bbe632f63bd926c54e4828c4dae9b4b0629d",
+  "limite": "Valida PostgreSQL, RLS y cron; no acredita por sí mismo el socket Android, la entrega de correo ni la notificación del dispositivo."
+}

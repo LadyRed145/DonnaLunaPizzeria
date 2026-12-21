@@ -1,0 +1,7 @@
+{
+ "fecha": "2026-12-20",
+ "migracion": "20261220223429_donna_s9_tiempo_preparacion",
+ "estado": "OK",
+ "resultado": "Preparación y entrega separadas, orden cronológico, compatibilidad, CRUD y replay; transacción revertida",
+ "alcance": "Prueba RPC real en Supabase con registros de fixture revertidos; no prueba la nueva UI de Android."
+}

@@ -1,0 +1,13 @@
+{
+  "fecha":"2026-12-20",
+  "migracion":"20261220225742_donna_s9_permisos_validacion_service_role",
+  "estado":"OK",
+  "service_role_puede_validar_texto":true,
+  "service_role_puede_validar_direccion":true,
+  "authenticated_puede_ejecutar_validador_texto":false,
+  "anon_puede_ejecutar_validador_direccion":false,
+  "insert_administrativo_valido":true,
+  "nombre_invalido_rechazado":true,
+  "prueba_revertida":true,
+  "alcance":"Comprobación de permisos y escritura con SET LOCAL ROLE service_role dentro de transacción revertida. No se modificaron políticas RLS."
+}

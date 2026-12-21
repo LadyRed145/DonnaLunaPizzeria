@@ -1,0 +1,171 @@
+{
+  "batido_chocolate": {
+    "archivo_original": "File:GLASS OF HAPPINESS.jpg",
+    "autor": "Elakkiya Loganayaki",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:GLASS_OF_HAPPINESS.jpg",
+    "licencia": "CC0",
+    "sha256": "a64008f7b34894022ee8b9c6679c6cde941d4fb17cd592f1202f487b0b662956",
+    "url_licencia": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "batido_frutilla": {
+    "archivo_original": "File:Strawberry Milkshake.jpg",
+    "autor": "Alex Gorzen",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Strawberry_Milkshake.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "sha256": "1fccb87e0339854399b50b14ad60fcbb24b221c93870ab0df46c7649d5db1abc",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "batido_platano": {
+    "archivo_original": "File:Banana Milkshake with hundreds and thousands.jpg",
+    "autor": "MyLifeStory from Bangsar, Malaysia",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Banana_Milkshake_with_hundreds_and_thousands.jpg",
+    "licencia": "CC BY 2.0",
+    "sha256": "658bbe46f5e4998af5e79ccf8d4faa61070a5161b785a81d3fd53a0bef7ae15d",
+    "url_licencia": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "batido_vainilla": {
+    "archivo_original": "File:Pizza Hut milkshake.JPG",
+    "autor": "D.W. Fisher-Freberg",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Pizza_Hut_milkshake.JPG",
+    "licencia": "CC BY-SA 3.0",
+    "sha256": "16ca2d153d9af7fb2c80cb86d767376ec1b6ccf4cf8919a536572f1e690abf51",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "cappuccino": {
+    "archivo_original": "File:Cappuccino with Chocolate.jpg",
+    "autor": "Benjamin Thomas",
+    "cambios": "Recorte de encuadre de estudio, conservando taza, plato y chocolate. Redimensionado y conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Cappuccino_with_Chocolate.jpg",
+    "licencia": "CC BY 2.0",
+    "revision_foto": "09-C4",
+    "sha256": "bef429b1593f6045b11b1eeb8b88422447c9fe1cb019fb57697a0ed3df1d8732",
+    "url_licencia": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "cola": {
+    "archivo_original": "File:Lata de Coca Cola.jpg",
+    "autor": "Veronidae",
+    "cambios": "Recorte del contorno de la lata con fondo transparente, conservando etiqueta. Redimensionado y conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lata_de_Coca_Cola.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "revision_foto": "09-C5",
+    "sha256": "1da0334ff93e095f6836b444de01b22042cca2e1d762ab6e373f77f09e02016c",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "cola_zero": {
+    "archivo_original": "File:Lata de Coca Cola zero.jpg",
+    "autor": "Veronidae",
+    "cambios": "Recorte del contorno de la lata con fondo transparente, conservando etiqueta. Redimensionado y conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Lata_de_Coca_Cola_zero.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "revision_foto": "09-C5",
+    "sha256": "97e865304ed7958ca4dcf37899c5b5cdc83008adc4cbf398e880f7a1d9bdab30",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "donna_chocolate": {
+    "archivo_original": "File:Dunkin-Donuts-Chocolate-Glazed.jpg",
+    "autor": "Evan-Amos",
+    "cambios": "Eliminación del fondo blanco exterior, conservando la cobertura de chocolate. Redimensionado y conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Dunkin-Donuts-Chocolate-Glazed.jpg",
+    "licencia": "Public domain",
+    "revision_foto": "09-C5",
+    "sha256": "0eb3d5f36dc07cb9b7b0374d8000cc2c360584d96ac064e6461774e51d3e2e52",
+    "url_licencia": ""
+  },
+  "donna_frambuesa": {
+    "archivo_original": "File:Peter-Pan-Bakery-Donut-Filled-Raspberry-Powdered.jpg",
+    "autor": "Evan-Amos",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Peter-Pan-Bakery-Donut-Filled-Raspberry-Powdered.jpg",
+    "licencia": "Public domain",
+    "sha256": "c39c80f5a887138b9a2c2a93bb7e1326aa7e9f722e605ac8cc3a9784ed58d089",
+    "url_licencia": ""
+  },
+  "donna_manjar": {
+    "archivo_original": "File:Dough-Donut-Dulce-de-Leche.jpg",
+    "autor": "Evan-Amos",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real. C4: eliminación de fondo blanco exterior, recorte y centrado transparente.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Dough-Donut-Dulce-de-Leche.jpg",
+    "licencia": "Public domain",
+    "revision_foto": "09-C4",
+    "sha256": "83654400c41133c8b58abd0539e354ff936a6d1bdc54b8a93e185c6ff98ecc78",
+    "url_licencia": ""
+  },
+  "donna_vainilla": {
+    "archivo_original": "File:Pastry-Donut-Frosted-Vanilla-and-Sprinkles.jpg",
+    "autor": "Evan-Amos",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Pastry-Donut-Frosted-Vanilla-and-Sprinkles.jpg",
+    "licencia": "Public domain",
+    "sha256": "b3bca4764fc8759f01daac920422e196292af37174cc87603ea40cb4c90734cb",
+    "url_licencia": ""
+  },
+  "espresso": {
+    "archivo_original": "File:Espresso coffee.jpg",
+    "autor": "Fraapal",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Espresso_coffee.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "sha256": "27896ac5a26ca9f7cd92d7f0606688f7eea22b168e7967ccb299b6a7d62cd50a",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "fanta": {
+    "archivo_original": "File:Fanta-Orange-Can-330ml 84177 (7116950883).jpg",
+    "autor": "Emilian Robert Vicol from Com. Balanesti, Romania",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Fanta-Orange-Can-330ml_84177_(7116950883).jpg",
+    "licencia": "CC BY 2.0",
+    "sha256": "646d36b4ac49e47a08e88bf8b9e8c3ee3b636957e2d20c828f7077d8c8abce3e",
+    "url_licencia": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "jugo_frutilla": {
+    "archivo_original": "File:Glass of strawberry juice 20180815.jpg",
+    "autor": "Santeri Viinamäki",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Glass_of_strawberry_juice_20180815.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "sha256": "c39153ba899b7949a0dae45dadffe940e36ec940e0fa777344c0d04dd5794f40",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "jugo_mango": {
+    "archivo_original": "File:Glass of Mango Juice.jpg",
+    "autor": "Lisa Pinehill",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Glass_of_Mango_Juice.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "sha256": "70c658051c3e46f3c348f6ba88fabc265278d51697c047d4b56ba8ce63b0cebf",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "jugo_naranja": {
+    "archivo_original": "File:Orange juice 2.jpg",
+    "autor": "No indicado (dominio público)",
+    "cambios": "Eliminación del fondo blanco exterior. Redimensionado y conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Orange_juice_2.jpg",
+    "licencia": "Public domain",
+    "revision_foto": "09-C4",
+    "sha256": "b11e61c243b1b5422de8407beff9866a41048a36c4a4e5d708cbc486937fc68e",
+    "url_licencia": ""
+  },
+  "jugo_pina": {
+    "archivo_original": "File:Pineapple juice in glass.jpg",
+    "autor": "B722N",
+    "cambios": "Redimensionado, marco redondeado, conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Pineapple_juice_in_glass.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "sha256": "e20739fb3ea9cab6cd078ec4da65cc18e35cc1c708e02238b811c58a11bb3b8e",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sprite": {
+    "archivo_original": "File:Sprite in a bottle! (26822632386).jpg",
+    "autor": "Willis Lam",
+    "cambios": "Recorte del contorno de botella, fondo transparente. Redimensionado y conversión a WebP. Fotografía referencial, no de la pizzería real.",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Sprite_in_a_bottle!_(26822632386).jpg",
+    "licencia": "CC BY-SA 2.0",
+    "revision_foto": "09-C4",
+    "sha256": "ceade9472987989ae54580fdc6eb40785380994c28ecf52fc3a79caa3e3ab7b3",
+    "url_licencia": "https://creativecommons.org/licenses/by-sa/2.0"
+  }
+}

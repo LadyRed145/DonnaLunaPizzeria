@@ -1,0 +1,10 @@
+{
+  "estado": "OK",
+  "fecha": "2026-12-20",
+  "jobname": "donna_s9_avisos_programados",
+  "schedule": "* * * * *",
+  "active": true,
+  "alcance": "Frecuencia temporal de demostración verificada en Supabase; no certifica la recepción del aviso por Android. Restaurar a 5 minutos después del video.",
+  "ultima_ejecucion_verificada": "2026-12-20T22:48:00.198432Z",
+  "resultado_ejecucion": "succeeded"
+}
