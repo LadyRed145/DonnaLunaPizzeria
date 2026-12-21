@@ -104,7 +104,9 @@ El flujo real de demostración requiere el asset debug de las cuentas autorizada
 | Realtime con sesión autorizada | 1/1 |
 | **Total de la matriz y Realtime** | **266/266** |
 
-Flujo real adicional de demostración: preparado; no se contabiliza como aprobado hasta su ejecución.
+**Recorrido real adicional completado el 20-12-2026:** 1/1 aprobado en 192,15 s (3 min 12 s), con los tres perfiles autenticados, CRUD de clientes y pedidos, validación de tiempos, filtros, historial, entrega, recordatorio remoto y notificación nativa de Android confirmada con la Activity en segundo plano mediante ejecución controlada de JobScheduler. Se confirmó la pantalla de recuperación PKCE, no el envío ni la recepción de correo para las cuentas ficticias.
+
+**Total acumulado: 267/267 resultados aprobados** (145 unitarias + 120 instrumentadas + 1 Realtime + 1 recorrido EFT adicional). No equivale a 267 casos distintos ni elimina los intentos previos fallidos; corresponde a la matriz original y al recorrido final aprobado.
 
 Las ocho comprobaciones dirigidas de captura son adicionales/repetidas y no se suman a la matriz. Las advertencias Lint son recomendaciones de versiones de dependencias y uso de extensiones KTX, no errores.
 
@@ -114,7 +116,7 @@ Pruebas de la base: aislamiento por rol, nueve RPC, revisiones, idempotencia, ca
 
 Abrir [Índice principal de evidencias](evidencias/semana9/Indice_evidencias.html). La versión pública incluye un resumen técnico; la galería y los reportes íntegros se entregan exclusivamente en el ZIP académico. El paquete académico conserva 24 capturas representativas de ambos temas, 35 archivos de informes vigentes y los registros de captura; las revisiones anteriores fueron retiradas.
 
-Dos capturas del formulario de pedido remoto (una por tema) fueron omitidas en la primera ronda porque no se pudo aislar la ventana con seguridad. El recorrido real de demostración aporta evidencias propias cuando finaliza correctamente.
+Dos capturas del formulario de pedido remoto (una por tema) fueron omitidas en la primera ronda porque no se pudo aislar la ventana con seguridad. El recorrido real adicional finalizó correctamente y su informe y capturas se incorporaron al ZIP académico.
 
 [Créditos de las fotografías](ui/src/main/assets/creditos_fotografias_donna.json): autor, fuente, licencia y huellas. Las imágenes son referenciales.
 
@@ -144,15 +146,15 @@ SHA-256 del APK validado: `64453f886b2372e698075c20879698f96a730f97b41d387803d10
 | Autenticación y recuperación | 10 | Auth real, roles, acceso inválido verificado, Keystore y PKCE; recuperación completa requiere correo legítimo. |
 | CRUD, listas y categorías | 15 | Clientes y pedidos, filtros, categorías, archivado lógico y pruebas de RPC. |
 | Registro y seguimiento | 15 | Historial, asignación, estados y Realtime autenticado, respaldo REST. |
-| Notificaciones | 10 | Avisos por estado, entrega próxima y promoción programada; JobScheduler sujeto a Android. |
+| Notificaciones | 10 | Aviso de cambio de estado, recordatorio de entrega y entrega final verificados; notificación Android confirmada en segundo plano mediante JobScheduler. Promoción programada cuando corresponde. |
 | Interfaz | 10 | Material 3, formularios, tarjetas y ambos temas, capturas representativas. |
 | Animaciones | 10 | Portada animada, fade in/out, transiciones; mostrar movimiento en video. |
 | Manejo de errores | 10 | Validación, credenciales inexistentes, revisión concurrente, conectividad y reintentos. |
 | Optimización | 5 | Perfil del APK vigente, consultas, listas y optimizaciones de UI. |
 | Presentación | 10 | Video Kaltura de 5–10 minutos, entrega independiente. |
-| Código y APK | 5 | Fuentes auditadas, APK íntegro, documentación y evidencias sin caché. |
+| Código y APK | 5 | Fuentes auditadas; ZIP final y APK independiente verificados tras el recorrido completo. |
 | **Total de la pauta** | **100** | La calificación corresponde al docente; no se predice automáticamente a partir del número de pruebas. |
 
-El ZIP académico incluye el APK y las 227 fuentes. Este README público resume la revisión original, sin atribuir una recompilación inexistente. El repositorio público omite las credenciales demo, el APK y todas las capturas de la galería académica como medida de privacidad. El código, recursos visuales de la aplicación, pruebas y migraciones sí se conservan. Las cuentas de demostración, las pruebas que las requieren y el índice visual completo solamente están disponibles en la entrega académica. Kaltura se graba y entrega personalmente.
+El ZIP académico incluye el APK y las 227 fuentes. Este README público resume la matriz original y el recorrido final adicional, sin atribuir una recompilación de producción inexistente. El repositorio público omite las credenciales demo, el APK y todas las capturas de la galería académica como medida de privacidad. El código, recursos visuales de la aplicación, pruebas y migraciones sí se conservan. Las cuentas de demostración, las pruebas que las requieren y el índice visual completo solamente están disponibles en la entrega académica. Kaltura se graba y entrega personalmente.
 
 Restaurar el intervalo de Cron a cinco minutos después del video con `supabase/verificaciones/restaurar_cron_despues_demo.sql`; después de la evaluación, revocar las cuentas de demostración. No modificar FireHold ni semanas anteriores.
